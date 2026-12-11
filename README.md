@@ -1,4 +1,4 @@
-#Selenium_parallel_pom_framework
+## Selenium_parallel_pom_framework
 
 Test automation framework for [automationexercise.com](https://automationexercise.com/), built with Java, Selenium WebDriver, TestNG, and the Page Object Model.
 
